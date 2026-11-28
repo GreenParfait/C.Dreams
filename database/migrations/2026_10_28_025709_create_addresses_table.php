@@ -12,9 +12,21 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('addresses', function (Blueprint $table) {
-            $table->id();
-            $table->timestamps();
-        });
+        $table->id();
+        $table->uuid('uuid')->unique();
+        $table->foreignId('user_id')->constrained()->cascadeOnDelete();
+        $table->foreignId('province_id')->constrained();
+        $table->foreignId('city_id')->constrained();
+        $table->foreignId('district_id')->constrained();
+        $table->foreignId('village_id')->nullable()->constrained();
+        $table->string('label'); // Rumah, Kantor
+        $table->string('recipient_name');
+        $table->string('phone');
+        $table->text('street');
+        $table->string('postal_code');
+        $table->boolean('is_default')->default(false);
+        $table->timestamps();
+    });
     }
 
     /**

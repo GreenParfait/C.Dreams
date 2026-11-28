@@ -13,13 +13,16 @@ return new class extends Migration
     {
         Schema::create('districts', function (Blueprint $table) {
             $table->id();
+            $table->uuid('uuid')->unique();
+            $table->foreignId('city_id')->constrained('cities')->restrictOnDelete();
+            $table->string('code', 6)->unique();
+            $table->string('name', 100);
             $table->timestamps();
+
+            $table->unique(['city_id', 'name']);
         });
     }
 
-    /**
-     * Reverse the migrations.
-     */
     public function down(): void
     {
         Schema::dropIfExists('districts');

@@ -16,6 +16,7 @@ class UserSeeder extends Seeder
             ['email' => 'superadmin@example.com'],
             [
                 'name'     => 'Super Admin',
+                'phone'    => '081234567890',
                 'password' => 'password123',   // di-hash otomatis oleh cast 'hashed'
                 'role_id'  => Role::where('slug', 'superadmin')->value('id'),
             ]

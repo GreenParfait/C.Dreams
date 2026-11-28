@@ -3,8 +3,10 @@
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
+use App\Models\Concerns\HasPublicUuid;
 
-class Faq extends Model
-{
-    //
+class Faq extends Model {
+    use HasPublicUuid;
+    protected $fillable = ['question', 'answer', 'sort_order', 'is_active'];
+    protected $casts = ['is_active' => 'boolean'];
 }

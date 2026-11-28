@@ -48,11 +48,27 @@ const navItems: NavItem[] = [
     key: "calendar",
     path: "/calendar",
   },
-  {
+    {
     icon: <UserCircleIcon fontSize={24} />,
-    name: "user",
-    // key: "user",
+    name: "Users",
+    // key: "users",
     path: "/users",
+  },
+  {
+    name: "Locations",
+    // key: "locations",
+    icon: <ListIcon fontSize={24} />,
+    subItems: [
+      { name: "Province", 
+        // key: "province",
+        path: "/location/province", pro: false },
+      { name: "City",
+        // key: "regency", 
+        path: "/location/city", pro: false },
+      { name: "District", 
+        // key: "district", 
+        path: "/location/district", pro: false },
+    ],
   },
   {
     icon: <UserCircleIcon fontSize={24} />,

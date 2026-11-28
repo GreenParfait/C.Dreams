@@ -13,6 +13,10 @@ const Calendar = lazy(() => import("./pages/Calendar"));
 const BarChart = lazy(() => import("./pages/Charts/BarChart"));
 const LineChart = lazy(() => import("./pages/Charts/LineChart"));
 const Home = lazy(() => import("./pages/Dashboard/Ecommerce"));
+const Province = lazy(() => import("./pages/Locations/Province/index"));
+const ProvinceForm = lazy(() => import("./pages/Locations/Province/form"));
+const City = lazy(() => import("./pages/Locations/City/index"));
+const CityForm = lazy(() => import("./pages/Locations/City/form"));
 const FormElements = lazy(() => import("./pages/Forms/FormElements"));
 const Blank = lazy(() => import("./pages/OtherPage/Blank"));
 const NotFound = lazy(() => import("./pages/OtherPage/NotFound"));
@@ -21,7 +25,7 @@ const Alerts = lazy(() => import("./pages/UiElements/Alerts"));
 const Avatars = lazy(() => import("./pages/UiElements/Avatars"));
 const Badges = lazy(() => import("./pages/UiElements/Badges"));
 const Buttons = lazy(() => import("./pages/UiElements/Buttons"));
-const UsersTables = lazy(() => import("./pages/Users/UserList"));
+const Users = lazy(() => import("./pages/Users/UserList"));
 const Images = lazy(() => import("./pages/UiElements/Images"));
 const Videos = lazy(() => import("./pages/UiElements/Videos"));
 const UserProfiles = lazy(() => import("./pages/UserProfiles"));
@@ -48,10 +52,20 @@ export default function App() {
               <Route path="/profile" element={<UserProfiles />} />
               <Route path="/calendar" element={<Calendar />} />
               <Route path="/blank" element={<Blank />} />
-              <Route path="/users" element={<UsersTables />} />
+              <Route path="/users" element={<Users />} />
 
+            
               {/* Forms */}
               <Route path="/form-elements" element={<FormElements />} />
+
+              {/* Locations */}
+              <Route path="/location/province" element={<Province />} />
+              <Route path="/location/province/create" element={<ProvinceForm />} />
+              <Route path="/location/province/:uuid/edit" element={<ProvinceForm />} />
+
+              <Route path="/location/city" element={<City />} />
+              <Route path="/location/city/create" element={<CityForm />} />
+              <Route path="/location/city/:uuid/edit" element={<CityForm />} />
 
               {/* Tables */}
               <Route path="/basic-tables" element={<BasicTables />} />

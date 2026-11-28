@@ -13,6 +13,12 @@ return new class extends Migration
     {
         Schema::create('style_hints', function (Blueprint $table) {
             $table->id();
+            $table->uuid('uuid')->unique();
+            $table->foreignId('collection_id')->nullable()->constrained()->nullOnDelete();
+            $table->string('title');
+            $table->text('description')->nullable();
+            $table->string('cover_image')->nullable();
+            $table->boolean('is_active')->default(true);
             $table->timestamps();
         });
     }

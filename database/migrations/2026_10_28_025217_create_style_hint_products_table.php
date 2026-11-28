@@ -12,8 +12,9 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('style_hint_products', function (Blueprint $table) {
-            $table->id();
-            $table->timestamps();
+           $table->foreignId('style_hint_id')->constrained()->cascadeOnDelete();
+           $table->foreignId('product_id')->constrained()->cascadeOnDelete();
+           $table->primary(['style_hint_id', 'product_id']);
         });
     }
 
