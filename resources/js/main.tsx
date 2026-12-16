@@ -7,18 +7,28 @@ import "swiper/swiper-bundle.css";
 import App from "./App.tsx";
 import { AppWrapper } from "./components/common/PageMeta.tsx";
 import { LanguageProvider } from "./context/LanguageContext.tsx";
-import { ThemeProvider } from "./context/ThemeContext.tsx";
+import { AuthProvider } from "./store/auth.tsx";
+import { CartProvider } from "./store/cart.tsx";
+import { LikesProvider } from "./store/likes.tsx";
 import "./i18n";
 import "../css/app.css";
 
+// Hanya mode terang: bersihkan sisa pilihan tema lama.
+document.documentElement.classList.remove("dark");
+localStorage.removeItem("theme");
+
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
-    <ThemeProvider>
       <LanguageProvider>
         <AppWrapper>
-          <App />
+          <AuthProvider>
+            <CartProvider>
+              <LikesProvider>
+                <App />
+              </LikesProvider>
+            </CartProvider>
+          </AuthProvider>
         </AppWrapper>
       </LanguageProvider>
-    </ThemeProvider>
   </StrictMode>,
 );

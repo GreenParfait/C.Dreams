@@ -89,7 +89,7 @@ export default function useTokenRefresh() {
     const onStorage = (e: StorageEvent) => {
       if (e.key !== "token") return;
       if (e.newValue) schedule();
-      else window.location.href = "/signin";
+      else window.location.href = "/login";
     };
     window.addEventListener("storage", onStorage);
 

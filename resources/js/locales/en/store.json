@@ -1,0 +1,373 @@
+{
+  "nav": {
+    "shop": "Shop",
+    "about": "About",
+    "collections": "Collections",
+    "cart": "Cart",
+    "account": "Account",
+    "login": "Login",
+    "register": "Register",
+    "search": "Search",
+    "likes": "My Likes",
+    "wishlist": "Wishlist",
+    "home": "Home",
+    "language": "Language"
+  },
+  "footer": {
+    "help": "Help",
+    "faq": "FAQ",
+    "payment": "Payment",
+    "privacy": "Privacy Policy",
+    "customer": "Customer",
+    "voucher": "Voucher",
+    "trackOrders": "Track Orders",
+    "products": "Products",
+    "apparel": "Apparel",
+    "accessories": "Accessories",
+    "followUs": "Follow Us",
+    "contactUs": "Contact Us"
+  },
+  "home": {
+    "tagline1": "Trends are fleeting",
+    "tagline2": "but culture is timeless",
+    "products": "Products",
+    "viewAll": "View All"
+  },
+  "shop": {
+    "sortBy": "Sort by",
+    "search": "Search",
+    "availability": "Availability",
+    "inStock": "In Stock",
+    "outOfStock": "Out Of Stock",
+    "category": "Category",
+    "price": "Price",
+    "products": "{count} products",
+    "noResult": "No products match your filter.",
+    "priceMax50": "≤ 50.000",
+    "price50150": "50.000 - 150.000",
+    "price150350": "150.000 - 350.000",
+    "price350": "350.000 +",
+    "sortNewest": "Newest",
+    "sortPriceAsc": "Price: low to high",
+    "sortPriceDesc": "Price: high to low",
+    "sortName": "Name A–Z"
+  },
+  "product": {
+    "details": "Details",
+    "size": "Size",
+    "colour": "Colour",
+    "sizeChart": "Size Chart",
+    "quantity": "Quantity",
+    "addToCart": "Add To Cart",
+    "buyNow": "Buy It Now",
+    "description": "Description",
+    "mayAlsoLike": "You May Also Like",
+    "soldOut": "Sold out",
+    "like": "Like",
+    "saveForLater": "Save to Wishlist",
+    "addedToCart": "Added to your cart.",
+    "savedToWishlist": "Saved to your wishlist."
+  },
+  "cart": {
+    "title": "Your Cart",
+    "item": "Item",
+    "qty": "Qty",
+    "value": "Value",
+    "action": "Action",
+    "subtotal": "Subtotal",
+    "shipping": "Shipping",
+    "discount": "Discount",
+    "total": "Total",
+    "checkout": "Check Out",
+    "deleteAll": "Delete All",
+    "moveToWishlist": "Move to Wishlist",
+    "empty": "Your cart is empty.",
+    "voucher": "Voucher code",
+    "apply": "Apply",
+    "delete": "Delete",
+    "atCheckout": "Calculated at checkout"
+  },
+  "payment": {
+    "title": "Payment With A Virtual Account",
+    "notice": "Make sure you make the payment before the payment limit is exceeded and with the correct amount.",
+    "invoice": "ID Invoice",
+    "userName": "User Name",
+    "phone": "Phone Number",
+    "email": "Email",
+    "detail": "Detail Transaction",
+    "vaNumber": "Payment Code/VA Number",
+    "billAmount": "Bill Amount",
+    "limit": "Payment Limit",
+    "success": "Payment Successful",
+    "failed": "Payment Failed",
+    "failedText": "This order was not paid.",
+    "successText": "Thank you! We have received your payment and will process your order.",
+    "demoTitle": "Demo payment",
+    "demoText": "No real payment gateway is connected. Use these buttons to simulate the bank transfer.",
+    "simulatePaid": "Simulate paid",
+    "simulateFailed": "Simulate failed"
+  },
+  "auth": {
+    "existingMember": "Existing Member",
+    "becomeMember": "Become Member",
+    "welcomeBack": "Welcome Back!",
+    "welcome": "Welcome!",
+    "email": "Email",
+    "password": "Password",
+    "passwordConfirm": "Password Confirm",
+    "noAccount": "Don't have an account?",
+    "registerNow": "Register Now",
+    "name": "Name",
+    "haveAccount": "Already have an account?",
+    "genericError": "Something went wrong, please try again.",
+    "forgot": "Forgot password?",
+    "forgotTitle": "Forgot password",
+    "forgotText": "Enter your email and we will send a reset link.",
+    "forgotSent": "If the email is registered, a reset link has been sent. Check your inbox.",
+    "sendLink": "Send reset link",
+    "resetTitle": "Reset password",
+    "resetText": "Choose a new password for your account.",
+    "resetDone": "Password changed. You can log in now.",
+    "resetSubmit": "Change password",
+    "newPassword": "New password",
+    "loginNow": "Login Now",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password"
+  },
+  "common": {
+    "comingSoon": "Coming soon",
+    "comingSoonText": "This page is being built.",
+    "loadError": "Failed to load data.",
+    "backToShop": "Back to Shop",
+    "soldOutLong": "Sold out",
+    "pickSize": "Select a size",
+    "cartSoon": "Cart is coming in the next phase."
+  },
+  "account": {
+    "profile": "Profile",
+    "password": "Password",
+    "addresses": "Addresses",
+    "logout": "Log out",
+    "phone": "Phone",
+    "language": "Language",
+    "save": "Save",
+    "saved": "Changes saved.",
+    "currentPassword": "Current password",
+    "newPassword": "New password",
+    "passwordChanged": "Password changed.",
+    "orders": "Orders"
+  },
+  "address": {
+    "add": "Add address",
+    "edit": "Edit",
+    "label": "Label",
+    "recipient": "Recipient",
+    "postalCode": "Postal code",
+    "province": "Province",
+    "city": "City",
+    "district": "District",
+    "street": "Street address",
+    "makeDefault": "Set as default",
+    "default": "Default",
+    "cancel": "Cancel",
+    "empty": "You have no saved addresses yet.",
+    "confirmDelete": "Delete this address?"
+  },
+  "likes": {
+    "empty": "You haven't liked any product yet."
+  },
+  "wishlist": {
+    "empty": "Your wishlist is empty. Use \"Save to Wishlist\" on a product page.",
+    "addToCart": "Add to cart",
+    "movedToCart": "Moved to your cart."
+  },
+  "checkout": {
+    "title": "Checkout",
+    "address": "Shipping address",
+    "noAddress": "You have no saved address yet.",
+    "addAddress": "Add address",
+    "manageAddresses": "Manage addresses",
+    "items": "Order items",
+    "backToCart": "Back to cart",
+    "voucherApplied": "Voucher {code} applied.",
+    "pay": "Pay now"
+  },
+  "order": {
+    "status": {
+      "pending_payment": "Awaiting payment",
+      "paid": "Paid",
+      "processing": "Processing",
+      "shipped": "Shipped",
+      "completed": "Completed",
+      "cancelled": "Cancelled",
+      "expired": "Expired"
+    },
+    "free": "Free",
+    "myOrders": "My Orders",
+    "empty": "You have no orders yet.",
+    "itemsCount": "item(s)",
+    "tracking": "Tracking number",
+    "timeline": "Order timeline",
+    "copy": "Copy",
+    "copied": "Copied",
+    "cancel": "Cancel order",
+    "confirmCancel": "Cancel this order?"
+  },
+  "track": {
+    "title": "Track Orders",
+    "text": "Enter your invoice number to see the order status.",
+    "search": "Track"
+  },
+  "voucher": {
+    "title": "Voucher",
+    "empty": "No active vouchers right now.",
+    "min": "Min. spend {amount}",
+    "max": "Max. discount {amount}",
+    "until": "Valid until {date}",
+    "copy": "Copy code"
+  },
+  "faq": {
+    "more": "Still have questions? Contact us via the footer."
+  },
+  "pages": {
+    "about": {
+      "title": "About",
+      "intro": "C.Dreams is a streetwear label built on one idea: trends are fleeting, but culture is timeless.",
+      "sections": [
+        {
+          "title": "What we make",
+          "body": "Apparel and accessories with a dark, layered look: hoodies, tees, pants, jackets, chains and rings."
+        },
+        {
+          "title": "How we work",
+          "body": "Small drops, honest sizing and clear prices. Every product page has a size chart so you can pick the right fit."
+        },
+        {
+          "title": "Contact",
+          "body": "partnership@c.dreams.co.id · +62 888-3699-500"
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Privacy Policy",
+      "intro": "Draft for the course project. Replace with the final policy before a real launch.",
+      "sections": [
+        {
+          "title": "Data we collect",
+          "body": "Name, email, phone number, shipping addresses and order history that you provide when you register and check out."
+        },
+        {
+          "title": "How we use it",
+          "body": "Only to create your account, process and ship your orders, and let you track them. We do not sell your data."
+        },
+        {
+          "title": "Security",
+          "body": "Passwords are stored hashed and sign-in uses expiring tokens. Payment details are never stored in this demo."
+        },
+        {
+          "title": "Your choices",
+          "body": "You can update your profile and addresses at any time from your account page."
+        }
+      ]
+    },
+    "payment": {
+      "title": "Payment",
+      "intro": "How paying for an order works at C.Dreams.",
+      "sections": [
+        {
+          "title": "Virtual Account",
+          "body": "After checkout you receive a 13-digit Virtual Account number and the exact amount to pay."
+        },
+        {
+          "title": "Payment limit",
+          "body": "Pay before the time limit shown on the payment page. Unpaid orders expire automatically and the items return to stock."
+        },
+        {
+          "title": "Vouchers and shipping",
+          "body": "Enter a voucher code at checkout. Shipping is a flat rate and free above the minimum spend shown at checkout."
+        },
+        {
+          "title": "After payment",
+          "body": "Use Track Orders with your invoice number to follow processing, shipping and the tracking number."
+        }
+      ]
+    }
+  },
+  "collections": {
+    "title": "Collections",
+    "intro": "Curated edits and outfit ideas from C.Dreams.",
+    "empty": "No collections yet.",
+    "view": "{count} style hits →",
+    "styleHits": "Style Hits",
+    "styleHitsText": "Outfit ideas you can shop in one go.",
+    "outfit": "{count} pieces in this look",
+    "noItems": "No items yet.",
+    "notFound": "Collection not found.",
+    "featured": "Featured piece",
+    "noHits": "No style hits in this collection yet."
+  },
+  "aboutPage": {
+    "title": "About",
+    "headline": "Born Rough, Dressed Sharp",
+    "manifesto": "Street culture runs in our veins. We don't follow trends — we outlast them. Worn by the bold. Made for the real.",
+    "meta": "Est. 2026 / Surabaya / C.Dreams / IFZA",
+    "imageAlt": "Streetwear on a busy street",
+    "ethos": "The Ethos",
+    "items": [
+      {
+        "label": "01 / Born from the street",
+        "text": "We don't design for the runway. We design for the sidewalk, the crowd, and the chaos of everyday urban life."
+      },
+      {
+        "label": "02 / Function over fashion",
+        "text": "Every detail has a purpose. Every cut is intentional. We build clothes that move with you, not against you."
+      },
+      {
+        "label": "03 / Local, loud, unapologetic",
+        "text": "Surabaya raised us. The street shaped us. We wear our roots with pride, and we're not toning it down for anyone."
+      }
+    ]
+  },
+  "privacyPage": {
+    "title": "Privacy Policy",
+    "intro": "This Privacy Policy describes how C.Dreams collects, uses, and discloses your personal information when you visit or make a purchase from the site.",
+    "sections": [
+      {
+        "title": "Contact",
+        "body": "After reviewing this policy, if you have additional questions, want more information about our privacy practices, or would like to make a complaint, please contact us by e-mail at partnership@c.dreams.co.id."
+      },
+      {
+        "title": "Collecting Personal Information",
+        "body": "When you visit the site, we collect certain information about your device, your interaction with the site, and information necessary to process your purchases. We may also collect additional information if you contact us for customer support. In this Privacy Policy, we refer to any information about an identifiable individual (including the information below) as “Personal Information”. See the list below for more information about what personal information we collect and why.",
+        "groups": [
+          {
+            "title": "Device information",
+            "items": [
+              "Purpose of collection: to load the site accurately for you, and to perform analytics on site usage to optimize our site.",
+              "Source of collection: collected automatically when you access our site using cookies, log files, web beacons, tags, or pixels.",
+              "Personal information collected: version of web browser, IP address, time zone, cookie information, what sites or products you view, search terms, and how you interact with the site."
+            ]
+          },
+          {
+            "title": "Order information",
+            "items": [
+              "Purpose of collection: to provide products or services to you to fulfill our contract, to process your payment information, arrange for shipping, and provide you with invoices and/or order confirmations, communicate with you, screen our orders for potential risk or fraud, and when in line with the preferences you have shared with us, provide you with information or advertising relating to our products or services.",
+              "Source of collection: collected from you.",
+              "Disclosure for a business purpose: shared with our payment and shipping partners.",
+              "Personal information collected: name, billing address, shipping address, payment information, email address, and phone number."
+            ]
+          },
+          {
+            "title": "Customer support information",
+            "items": [
+              "Purpose of collection: to provide customer support.",
+              "Source of collection: collected from you.",
+              "Disclosure for a business purpose: not shared with third parties.",
+              "Personal information collected: the details you send us, such as your name, email address, order number, and messages."
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

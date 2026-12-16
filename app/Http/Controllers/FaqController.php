@@ -7,59 +7,15 @@ use Illuminate\Http\Request;
 
 class FaqController extends Controller
 {
-    /**
-     * Display a listing of the resource.
-     */
-    public function index()
+    /** `?lang=en` memakai terjemahan Inggris bila diisi; selain itu (atau bila kosong) bahasa Indonesia. */
+    public function index(Request $request)
     {
-        //
-    }
+        $en = $request->query('lang') === 'en';
+        $rows = Faq::where('is_active', true)->orderBy('sort_order')->get()->map(fn (Faq $f) => [
+            'question' => ($en && $f->question_en) ? $f->question_en : $f->question,
+            'answer' => ($en && $f->answer_en) ? $f->answer_en : $f->answer,
+        ]);
 
-    /**
-     * Show the form for creating a new resource.
-     */
-    public function create()
-    {
-        //
-    }
-
-    /**
-     * Store a newly created resource in storage.
-     */
-    public function store(Request $request)
-    {
-        //
-    }
-
-    /**
-     * Display the specified resource.
-     */
-    public function show(Faq $faq)
-    {
-        //
-    }
-
-    /**
-     * Show the form for editing the specified resource.
-     */
-    public function edit(Faq $faq)
-    {
-        //
-    }
-
-    /**
-     * Update the specified resource in storage.
-     */
-    public function update(Request $request, Faq $faq)
-    {
-        //
-    }
-
-    /**
-     * Remove the specified resource from storage.
-     */
-    public function destroy(Faq $faq)
-    {
-        //
+        return response()->json(['data' => $rows]);
     }
 }

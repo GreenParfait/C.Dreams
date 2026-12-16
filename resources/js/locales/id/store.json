@@ -1,0 +1,373 @@
+{
+  "nav": {
+    "shop": "Belanja",
+    "about": "Tentang",
+    "collections": "Koleksi",
+    "cart": "Keranjang",
+    "account": "Akun",
+    "login": "Masuk",
+    "register": "Daftar",
+    "search": "Cari",
+    "likes": "Favorit Saya",
+    "wishlist": "Wishlist",
+    "home": "Beranda",
+    "language": "Bahasa"
+  },
+  "footer": {
+    "help": "Bantuan",
+    "faq": "FAQ",
+    "payment": "Pembayaran",
+    "privacy": "Kebijakan Privasi",
+    "customer": "Pelanggan",
+    "voucher": "Voucher",
+    "trackOrders": "Lacak Pesanan",
+    "products": "Produk",
+    "apparel": "Apparel",
+    "accessories": "Aksesori",
+    "followUs": "Ikuti Kami",
+    "contactUs": "Hubungi Kami"
+  },
+  "home": {
+    "tagline1": "Tren datang dan pergi",
+    "tagline2": "tapi budaya abadi",
+    "products": "Produk",
+    "viewAll": "Lihat Semua"
+  },
+  "shop": {
+    "sortBy": "Urutkan",
+    "search": "Cari",
+    "availability": "Ketersediaan",
+    "inStock": "Tersedia",
+    "outOfStock": "Habis",
+    "category": "Kategori",
+    "price": "Harga",
+    "products": "{count} produk",
+    "noResult": "Tidak ada produk yang cocok dengan filter.",
+    "priceMax50": "≤ 50.000",
+    "price50150": "50.000 - 150.000",
+    "price150350": "150.000 - 350.000",
+    "price350": "350.000 +",
+    "sortNewest": "Terbaru",
+    "sortPriceAsc": "Harga: rendah ke tinggi",
+    "sortPriceDesc": "Harga: tinggi ke rendah",
+    "sortName": "Nama A–Z"
+  },
+  "product": {
+    "details": "Detail",
+    "size": "Ukuran",
+    "colour": "Warna",
+    "sizeChart": "Panduan Ukuran",
+    "quantity": "Jumlah",
+    "addToCart": "Tambah ke Keranjang",
+    "buyNow": "Beli Sekarang",
+    "description": "Deskripsi",
+    "mayAlsoLike": "Mungkin Anda Suka",
+    "soldOut": "Stok habis",
+    "like": "Suka",
+    "saveForLater": "Simpan ke Wishlist",
+    "addedToCart": "Ditambahkan ke keranjang.",
+    "savedToWishlist": "Disimpan ke wishlist."
+  },
+  "cart": {
+    "title": "Keranjang Anda",
+    "item": "Barang",
+    "qty": "Jml",
+    "value": "Harga",
+    "action": "Aksi",
+    "subtotal": "Subtotal",
+    "shipping": "Ongkos Kirim",
+    "discount": "Diskon",
+    "total": "Total",
+    "checkout": "Check Out",
+    "deleteAll": "Hapus Semua",
+    "moveToWishlist": "Pindah ke Wishlist",
+    "empty": "Keranjang Anda kosong.",
+    "voucher": "Kode voucher",
+    "apply": "Pakai",
+    "delete": "Hapus",
+    "atCheckout": "Dihitung saat checkout"
+  },
+  "payment": {
+    "title": "Pembayaran dengan Virtual Account",
+    "notice": "Pastikan Anda membayar sebelum batas waktu terlewati dan dengan nominal yang tepat.",
+    "invoice": "ID Invoice",
+    "userName": "Nama Pengguna",
+    "phone": "Nomor Telepon",
+    "email": "Email",
+    "detail": "Rincian Transaksi",
+    "vaNumber": "Kode Pembayaran/No. VA",
+    "billAmount": "Jumlah Tagihan",
+    "limit": "Batas Pembayaran",
+    "success": "Pembayaran Berhasil",
+    "failed": "Pembayaran Gagal",
+    "failedText": "Pesanan ini tidak dibayar.",
+    "successText": "Terima kasih! Pembayaran Anda sudah kami terima dan pesanan akan diproses.",
+    "demoTitle": "Pembayaran demo",
+    "demoText": "Belum ada payment gateway sungguhan. Pakai tombol ini untuk mensimulasikan transfer bank.",
+    "simulatePaid": "Simulasi berhasil bayar",
+    "simulateFailed": "Simulasi gagal bayar"
+  },
+  "auth": {
+    "existingMember": "Member Lama",
+    "becomeMember": "Jadi Member",
+    "welcomeBack": "Selamat Datang Kembali!",
+    "welcome": "Selamat Datang!",
+    "email": "Email",
+    "password": "Kata Sandi",
+    "passwordConfirm": "Konfirmasi Kata Sandi",
+    "noAccount": "Belum punya akun?",
+    "registerNow": "Daftar Sekarang",
+    "name": "Nama",
+    "haveAccount": "Sudah punya akun?",
+    "genericError": "Terjadi kesalahan, silakan coba lagi.",
+    "forgot": "Lupa password?",
+    "forgotTitle": "Lupa password",
+    "forgotText": "Masukkan email, kami kirim tautan untuk reset.",
+    "forgotSent": "Jika email terdaftar, tautan reset sudah dikirim. Cek kotak masuk.",
+    "sendLink": "Kirim tautan reset",
+    "resetTitle": "Atur ulang password",
+    "resetText": "Pilih password baru untuk akunmu.",
+    "resetDone": "Password berhasil diubah. Silakan login.",
+    "resetSubmit": "Ubah password",
+    "newPassword": "Password baru",
+    "loginNow": "Masuk Sekarang",
+    "showPassword": "Tampilkan kata sandi",
+    "hidePassword": "Sembunyikan kata sandi"
+  },
+  "common": {
+    "comingSoon": "Segera hadir",
+    "comingSoonText": "Halaman ini sedang dibuat.",
+    "loadError": "Gagal memuat data.",
+    "backToShop": "Kembali ke Shop",
+    "soldOutLong": "Stok habis",
+    "pickSize": "Pilih ukuran",
+    "cartSoon": "Keranjang akan hadir di fase berikutnya."
+  },
+  "account": {
+    "profile": "Profil",
+    "password": "Kata Sandi",
+    "addresses": "Alamat",
+    "logout": "Keluar",
+    "phone": "Telepon",
+    "language": "Bahasa",
+    "save": "Simpan",
+    "saved": "Perubahan disimpan.",
+    "currentPassword": "Kata sandi saat ini",
+    "newPassword": "Kata sandi baru",
+    "passwordChanged": "Kata sandi diubah.",
+    "orders": "Pesanan"
+  },
+  "address": {
+    "add": "Tambah alamat",
+    "edit": "Ubah",
+    "label": "Label",
+    "recipient": "Penerima",
+    "postalCode": "Kode pos",
+    "province": "Provinsi",
+    "city": "Kota/Kabupaten",
+    "district": "Kecamatan",
+    "street": "Alamat lengkap",
+    "makeDefault": "Jadikan utama",
+    "default": "Utama",
+    "cancel": "Batal",
+    "empty": "Belum ada alamat tersimpan.",
+    "confirmDelete": "Hapus alamat ini?"
+  },
+  "likes": {
+    "empty": "Belum ada produk yang Anda sukai."
+  },
+  "wishlist": {
+    "empty": "Wishlist kosong. Gunakan \"Simpan ke Wishlist\" di halaman produk.",
+    "addToCart": "Masukkan keranjang",
+    "movedToCart": "Dipindah ke keranjang."
+  },
+  "checkout": {
+    "title": "Checkout",
+    "address": "Alamat pengiriman",
+    "noAddress": "Anda belum punya alamat tersimpan.",
+    "addAddress": "Tambah alamat",
+    "manageAddresses": "Kelola alamat",
+    "items": "Item pesanan",
+    "backToCart": "Kembali ke keranjang",
+    "voucherApplied": "Voucher {code} dipakai.",
+    "pay": "Bayar sekarang"
+  },
+  "order": {
+    "status": {
+      "pending_payment": "Menunggu pembayaran",
+      "paid": "Dibayar",
+      "processing": "Diproses",
+      "shipped": "Dikirim",
+      "completed": "Selesai",
+      "cancelled": "Dibatalkan",
+      "expired": "Kedaluwarsa"
+    },
+    "free": "Gratis",
+    "myOrders": "Pesanan Saya",
+    "empty": "Anda belum punya pesanan.",
+    "itemsCount": "item",
+    "tracking": "Nomor resi",
+    "timeline": "Riwayat pesanan",
+    "copy": "Salin",
+    "copied": "Tersalin",
+    "cancel": "Batalkan pesanan",
+    "confirmCancel": "Batalkan pesanan ini?"
+  },
+  "track": {
+    "title": "Lacak Pesanan",
+    "text": "Masukkan nomor invoice untuk melihat status pesanan.",
+    "search": "Lacak"
+  },
+  "voucher": {
+    "title": "Voucher",
+    "empty": "Belum ada voucher aktif.",
+    "min": "Min. belanja {amount}",
+    "max": "Maks. diskon {amount}",
+    "until": "Berlaku hingga {date}",
+    "copy": "Salin kode"
+  },
+  "faq": {
+    "more": "Masih ada pertanyaan? Hubungi kami lewat footer."
+  },
+  "pages": {
+    "about": {
+      "title": "Tentang Kami",
+      "intro": "C.Dreams adalah label streetwear dengan satu pegangan: tren itu sementara, budaya itu abadi.",
+      "sections": [
+        {
+          "title": "Yang kami buat",
+          "body": "Pakaian dan aksesori bernuansa gelap dan berlapis: hoodie, kaos, celana, jaket, kalung, dan cincin."
+        },
+        {
+          "title": "Cara kerja kami",
+          "body": "Rilis kecil, ukuran jujur, harga jelas. Setiap halaman produk punya panduan ukuran agar Anda memilih yang pas."
+        },
+        {
+          "title": "Kontak",
+          "body": "partnership@c.dreams.co.id · +62 888-3699-500"
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Kebijakan Privasi",
+      "intro": "Draf untuk proyek kuliah. Ganti dengan kebijakan final sebelum peluncuran sungguhan.",
+      "sections": [
+        {
+          "title": "Data yang kami kumpulkan",
+          "body": "Nama, email, nomor telepon, alamat pengiriman, dan riwayat pesanan yang Anda berikan saat mendaftar dan checkout."
+        },
+        {
+          "title": "Penggunaan data",
+          "body": "Hanya untuk membuat akun, memproses dan mengirim pesanan, serta melacaknya. Kami tidak menjual data Anda."
+        },
+        {
+          "title": "Keamanan",
+          "body": "Password disimpan terenkripsi (hash) dan login memakai token yang kedaluwarsa. Data pembayaran tidak disimpan pada demo ini."
+        },
+        {
+          "title": "Pilihan Anda",
+          "body": "Anda dapat mengubah profil dan alamat kapan saja lewat halaman akun."
+        }
+      ]
+    },
+    "payment": {
+      "title": "Pembayaran",
+      "intro": "Cara membayar pesanan di C.Dreams.",
+      "sections": [
+        {
+          "title": "Virtual Account",
+          "body": "Setelah checkout Anda mendapat nomor Virtual Account 13 digit dan nominal yang harus dibayar."
+        },
+        {
+          "title": "Batas waktu",
+          "body": "Bayar sebelum batas waktu di halaman pembayaran. Pesanan yang tidak dibayar kedaluwarsa otomatis dan stok dikembalikan."
+        },
+        {
+          "title": "Voucher dan ongkir",
+          "body": "Masukkan kode voucher saat checkout. Ongkir flat dan gratis di atas minimal belanja yang tertera saat checkout."
+        },
+        {
+          "title": "Setelah bayar",
+          "body": "Pakai Track Orders dengan nomor invoice untuk memantau proses, pengiriman, dan nomor resi."
+        }
+      ]
+    }
+  },
+  "collections": {
+    "title": "Koleksi",
+    "intro": "Pilihan edit dan ide outfit dari C.Dreams.",
+    "empty": "Belum ada koleksi.",
+    "view": "{count} style hits →",
+    "styleHits": "Style Hits",
+    "styleHitsText": "Ide outfit yang bisa langsung kamu belanja.",
+    "outfit": "{count} item dalam tampilan ini",
+    "noItems": "Belum ada item.",
+    "notFound": "Koleksi tidak ditemukan.",
+    "featured": "Produk unggulan",
+    "noHits": "Belum ada style hits di koleksi ini."
+  },
+  "aboutPage": {
+    "title": "Tentang Kami",
+    "headline": "Lahir Keras, Tampil Tajam",
+    "manifesto": "Budaya jalanan mengalir di nadi kami. Kami tidak mengikuti tren — kami bertahan lebih lama darinya. Dipakai yang berani. Dibuat untuk yang nyata.",
+    "meta": "Est. 2026 / Surabaya / C.Dreams / IFZA",
+    "imageAlt": "Streetwear di jalanan kota",
+    "ethos": "Prinsip Kami",
+    "items": [
+      {
+        "label": "01 / Lahir dari jalanan",
+        "text": "Kami tidak mendesain untuk runway. Kami mendesain untuk trotoar, keramaian, dan hiruk-pikuk kehidupan kota sehari-hari."
+      },
+      {
+        "label": "02 / Fungsi di atas gaya",
+        "text": "Setiap detail punya tujuan. Setiap potongan disengaja. Kami membuat pakaian yang bergerak bersamamu, bukan melawanmu."
+      },
+      {
+        "label": "03 / Lokal, lantang, tanpa kompromi",
+        "text": "Surabaya membesarkan kami. Jalanan membentuk kami. Kami memakai akar kami dengan bangga, dan tidak akan meredamnya untuk siapa pun."
+      }
+    ]
+  },
+  "privacyPage": {
+    "title": "Kebijakan Privasi",
+    "intro": "Kebijakan Privasi ini menjelaskan bagaimana C.Dreams mengumpulkan, menggunakan, dan membagikan informasi pribadi Anda saat Anda mengunjungi atau berbelanja di situs ini.",
+    "sections": [
+      {
+        "title": "Kontak",
+        "body": "Setelah membaca kebijakan ini, jika Anda memiliki pertanyaan, ingin tahu lebih banyak tentang praktik privasi kami, atau ingin menyampaikan keluhan, silakan hubungi kami melalui email di partnership@c.dreams.co.id."
+      },
+      {
+        "title": "Pengumpulan Informasi Pribadi",
+        "body": "Saat Anda mengunjungi situs, kami mengumpulkan informasi tertentu tentang perangkat Anda, interaksi Anda dengan situs, dan informasi yang diperlukan untuk memproses pembelian Anda. Kami juga dapat mengumpulkan informasi tambahan jika Anda menghubungi kami untuk bantuan pelanggan. Dalam Kebijakan Privasi ini, setiap informasi tentang individu yang dapat dikenali (termasuk informasi di bawah) kami sebut “Informasi Pribadi”. Lihat daftar berikut untuk mengetahui informasi pribadi apa yang kami kumpulkan dan alasannya.",
+        "groups": [
+          {
+            "title": "Informasi perangkat",
+            "items": [
+              "Tujuan pengumpulan: menampilkan situs dengan tepat untuk Anda dan menganalisis penggunaan situs untuk mengoptimalkannya.",
+              "Sumber pengumpulan: dikumpulkan otomatis saat Anda mengakses situs melalui cookie, file log, web beacon, tag, atau piksel.",
+              "Informasi pribadi yang dikumpulkan: versi browser, alamat IP, zona waktu, informasi cookie, halaman atau produk yang Anda lihat, kata kunci pencarian, dan cara Anda berinteraksi dengan situs."
+            ]
+          },
+          {
+            "title": "Informasi pesanan",
+            "items": [
+              "Tujuan pengumpulan: menyediakan produk atau layanan sesuai perjanjian, memproses informasi pembayaran, mengatur pengiriman, memberikan invoice dan/atau konfirmasi pesanan, berkomunikasi dengan Anda, memeriksa pesanan dari potensi risiko atau penipuan, serta—sesuai preferensi yang Anda berikan—mengirimkan informasi atau promosi tentang produk dan layanan kami.",
+              "Sumber pengumpulan: dikumpulkan dari Anda.",
+              "Pengungkapan untuk keperluan bisnis: dibagikan kepada mitra pembayaran dan pengiriman kami.",
+              "Informasi pribadi yang dikumpulkan: nama, alamat penagihan, alamat pengiriman, informasi pembayaran, alamat email, dan nomor telepon."
+            ]
+          },
+          {
+            "title": "Informasi bantuan pelanggan",
+            "items": [
+              "Tujuan pengumpulan: memberikan bantuan pelanggan.",
+              "Sumber pengumpulan: dikumpulkan dari Anda.",
+              "Pengungkapan untuk keperluan bisnis: tidak dibagikan kepada pihak ketiga.",
+              "Informasi pribadi yang dikumpulkan: data yang Anda kirimkan, seperti nama, alamat email, nomor pesanan, dan isi pesan."
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

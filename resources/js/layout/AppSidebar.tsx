@@ -1,22 +1,16 @@
-import { useSidebar } from "@/context/SidebarContext";
+﻿import { useSidebar } from "@/context/SidebarContext";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { Link, useLocation } from "react-router";
 import {
-  BoxCubeIcon,
-  CalenderIcon,
   ChevronDownIcon,
+  BoxCubeIcon,
   GridIcon,
-  HorizontaLDots,
   ListIcon,
-  PageIcon,
   PieChartIcon,
-  PlugInIcon,
-  TableIcon,
   UserCircleIcon,
 } from "../icons";
 import { cn } from "../utils";
-import SidebarWidget from "./SidebarWidget";
 
 type NavItem = {
   name: string;
@@ -36,113 +30,46 @@ type NavItem = {
 };
 
 const navItems: NavItem[] = [
+  { icon: <GridIcon fontSize={24} />, name: "Dashboard", key: "dashboard", path: "/admin" },
+  { icon: <BoxCubeIcon fontSize={24} />, name: "Orders", key: "orders", path: "/admin/orders" },
   {
-    icon: <GridIcon fontSize={24} />,
-    name: "Dashboard",
-    key: "dashboard",
-    subItems: [{ name: "Ecommerce", key: "ecommerceHome", path: "/" }],
-  },
-  {
-    icon: <CalenderIcon fontSize={24} />,
-    name: "Calendar",
-    key: "calendar",
-    path: "/calendar",
-  },
-    {
-    icon: <UserCircleIcon fontSize={24} />,
-    name: "Users",
-    // key: "users",
-    path: "/users",
-  },
-  {
-    name: "Locations",
-    // key: "locations",
     icon: <ListIcon fontSize={24} />,
+    name: "Catalog",
+    key: "catalog",
     subItems: [
-      { name: "Province", 
-        // key: "province",
-        path: "/location/province", pro: false },
-      { name: "City",
-        // key: "regency", 
-        path: "/location/city", pro: false },
-      { name: "District", 
-        // key: "district", 
-        path: "/location/district", pro: false },
+      { name: "Products", key: "products", path: "/admin/products" },
+      { name: "Categories", key: "categories", path: "/admin/categories" },
+      { name: "Size Charts", key: "sizeCharts", path: "/admin/size-charts" },
     ],
   },
-  {
-    icon: <UserCircleIcon fontSize={24} />,
-    name: "User Profile",
-    key: "userProfile",
-    path: "/profile",
-  },
-  {
-    name: "Forms",
-    key: "forms",
-    icon: <ListIcon fontSize={24} />,
-    subItems: [
-      {
-        name: "Form Elements",
-        key: "formElements",
-        path: "/form-elements",
-        pro: false,
-      },
-    ],
-  },
-  {
-    name: "Tables",
-    key: "tables",
-    icon: <TableIcon fontSize={24} />,
-    subItems: [
-      {
-        name: "Basic Tables",
-        key: "basicTables",
-        path: "/basic-tables",
-        pro: false,
-      },
-    ],
-  },
-  {
-    name: "Pages",
-    key: "pages",
-    icon: <PageIcon fontSize={24} />,
-    subItems: [{ name: "Blank Page", key: "blankPage", path: "/blank" }],
-  },
-];
-
-const othersItems: NavItem[] = [
   {
     icon: <PieChartIcon fontSize={24} />,
-    name: "Charts",
-    key: "charts",
+    name: "Marketing",
+    key: "marketing",
     subItems: [
-      { name: "Line Chart", key: "lineChart", path: "/line-chart" },
-      { name: "Bar Chart", key: "barChart", path: "/bar-chart" },
+      { name: "Vouchers", key: "vouchers", path: "/admin/vouchers" },
+      { name: "Collections", key: "collections", path: "/admin/collections" },
+      { name: "Style Hits", key: "styleHits", path: "/admin/style-hits" },
+      { name: "FAQ", key: "faqs", path: "/admin/faqs" },
     ],
   },
+  { icon: <UserCircleIcon fontSize={24} />, name: "Users", key: "users", path: "/admin/users" },
   {
-    icon: <BoxCubeIcon fontSize={24} />,
-    name: "UI Elements",
-    key: "uiElements",
+    icon: <ListIcon fontSize={24} />,
+    name: "Locations",
+    key: "locations",
     subItems: [
-      { name: "Alerts", key: "alerts", path: "/alerts", pro: false },
-      { name: "Avatar", key: "avatar", path: "/avatars", pro: false },
-      { name: "Badge", key: "badge", path: "/badge", pro: false },
-      { name: "Buttons", key: "buttons", path: "/buttons", pro: false },
-      { name: "Images", key: "images", path: "/images", pro: false },
-      { name: "Videos", key: "videos", path: "/videos", pro: false },
+      { name: "Province", key: "province", path: "/admin/location/province" },
+      { name: "City", key: "city", path: "/admin/location/city" },
+      { name: "District", key: "district", path: "/admin/location/district" },
+      { name: "Village", key: "village", path: "/admin/location/village" },
     ],
   },
-  {
-    icon: <PlugInIcon fontSize={24} />,
-    name: "Authentication",
-    key: "authentication",
-    subItems: [
-      { name: "Sign In", key: "signIn", path: "/signin", pro: false },
-      { name: "Sign Up", key: "signUp", path: "/signup", pro: false },
-    ],
-  },
+  { icon: <GridIcon fontSize={24} />, name: "Settings", key: "settings", path: "/admin/settings" },
+  { icon: <UserCircleIcon fontSize={24} />, name: "User Profile", key: "userProfile", path: "/admin/profile" },
 ];
+
+const othersItems: NavItem[] = [];
 
 const AppSidebar: React.FC = () => {
   const { isExpanded, isMobileOpen, isHovered, setIsHovered, setIsMobileOpen } =
@@ -252,7 +179,7 @@ const AppSidebar: React.FC = () => {
 
               {(isExpanded || isHovered || isMobileOpen) && (
                 <span className="menu-item-text">
-                  {nav.key ? t(`sidebar.items.${nav.key}`) : nav.name}
+                  {nav.key ? t(`admin:nav.${nav.key}`) : nav.name}
                 </span>
               )}
               {nav.new && (isExpanded || isHovered || isMobileOpen) && (
@@ -298,7 +225,7 @@ const AppSidebar: React.FC = () => {
                 </span>
                 {(isExpanded || isHovered || isMobileOpen) && (
                   <span className="menu-item-text">
-                    {nav.key ? t(`sidebar.items.${nav.key}`) : nav.name}
+                    {nav.key ? t(`admin:nav.${nav.key}`) : nav.name}
                   </span>
                 )}
               </Link>
@@ -330,7 +257,7 @@ const AppSidebar: React.FC = () => {
                       }`}
                     >
                       {subItem.key
-                        ? t(`sidebar.items.${subItem.key}`)
+                        ? t(`admin:nav.${subItem.key}`)
                         : subItem.name}
                       <span className="ms-auto flex items-center gap-1">
                         {subItem.new && (
@@ -385,7 +312,7 @@ const AppSidebar: React.FC = () => {
           !isExpanded && !isHovered ? "xl:justify-center" : "justify-start",
         )}
       >
-        <Link to="/">
+        <Link to="/admin">
           {isExpanded || isHovered || isMobileOpen ? (
             <>
               <img
@@ -418,42 +345,12 @@ const AppSidebar: React.FC = () => {
         <nav className="mb-6">
           <div className="flex flex-col gap-4">
             <div>
-              <h2
-                className={`mb-4 flex text-xs leading-5 text-gray-400 uppercase ${
-                  !isExpanded && !isHovered
-                    ? "xl:justify-center"
-                    : "justify-start"
-                }`}
-              >
-                {isExpanded || isHovered || isMobileOpen ? (
-                  t("sidebar.groups.menu")
-                ) : (
-                  <HorizontaLDots className="size-6" />
-                )}
-              </h2>
               {renderMenuItems(navItems, "main")}
             </div>
 
-            <div>
-              <h2
-                className={`mb-4 flex text-xs leading-5 text-gray-400 uppercase ${
-                  !isExpanded && !isHovered
-                    ? "xl:justify-center"
-                    : "justify-start"
-                }`}
-              >
-                {isExpanded || isHovered || isMobileOpen ? (
-                  t("sidebar.groups.others")
-                ) : (
-                  <HorizontaLDots className="size-6" />
-                )}
-              </h2>
-              {renderMenuItems(othersItems, "others")}
-            </div>
           </div>
         </nav>
 
-        {isExpanded || isHovered || isMobileOpen ? <SidebarWidget /> : null}
       </div>
     </aside>
   );
